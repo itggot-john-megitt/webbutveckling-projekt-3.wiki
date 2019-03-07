@@ -2,7 +2,7 @@ Welcome to the webbutveckling-projekt-3 wiki!
 
 ## 2019-03-07
 #### Vad gick bra?
-Jag kom igång med webbutvecklingen och började följa min skiss. Jag skrev på min startsidas HTML och tillhörande CSS. 
+Jag kom igång med webbutvecklingen och började följa min skiss. Jag skrev på min startsidas HTML och tillhörande CSS. Jag lade till grundläggande komponenter på sidan som wrapper, header, main, nav, footer och lade till en media-query för större skärmar. Sidan görs först till mobile.
 
 #### Vad hade jag för problem?
 Jag har fortfarande inte valt tema och hade hoppats på att få mer gjort av det som finns beskrivt i min skiss.
