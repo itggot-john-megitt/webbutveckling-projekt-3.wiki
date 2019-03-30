@@ -1,5 +1,13 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+
+## 2019-03-28
+#### Vad gick bra?
+
+#### Vad hade jag för problem?
+
+#### Vad ska jag göra nästa gång?
+
 ## 2019-03-21
 #### Vad gick bra?
 
