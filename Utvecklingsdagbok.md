@@ -1,6 +1,6 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
-Ska fylla på här på lördag och spela in film
+Ska fylla på här på ~~lör~~söndag och spela in film
 
 ## 2019-03-29
 #### Vad gick bra?
