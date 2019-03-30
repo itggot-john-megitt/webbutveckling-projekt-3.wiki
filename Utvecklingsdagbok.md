@@ -1,7 +1,22 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+Ska fylla på här på lördag och spela in film
+
+## 2019-03-29
+#### Vad gick bra?
+
+#### Vad hade jag för problem?
+
+#### Vad ska jag göra nästa gång?
 
 ## 2019-03-28
+#### Vad gick bra?
+
+#### Vad hade jag för problem?
+
+#### Vad ska jag göra nästa gång?
+
+## 2019-03-26
 #### Vad gick bra?
 
 #### Vad hade jag för problem?
