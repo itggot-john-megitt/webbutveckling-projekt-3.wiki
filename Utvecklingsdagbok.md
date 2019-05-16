@@ -1,35 +1,5 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
-Ska fylla på här på ~~lör~~söndag och spela in film
-
-## 2019-03-29
-#### Vad gick bra?
-
-#### Vad hade jag för problem?
-
-#### Vad ska jag göra nästa gång?
-
-## 2019-03-28
-#### Vad gick bra?
-
-#### Vad hade jag för problem?
-
-#### Vad ska jag göra nästa gång?
-
-## 2019-03-26
-#### Vad gick bra?
-
-#### Vad hade jag för problem?
-
-#### Vad ska jag göra nästa gång?
-
-## 2019-03-21
-#### Vad gick bra?
-
-#### Vad hade jag för problem?
-
-#### Vad ska jag göra nästa gång?
-
 ## 2019-03-14
 #### Vad gick bra?
 Jag letade efter ikoner till min header och lyckades efter ett tag anpassa deras storlek och centrera dem vertikalt i headern och placerade dem som jag ville. Jag lyckades lägga till en javascript funktion för att få en animerad hamburgermeny (min "nav") som glider in över skärmen på mobile. Jag valde temat mat, mer bestämt matlådor med olika rätter som jag säljer på sidan.
